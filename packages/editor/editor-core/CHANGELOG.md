@@ -1,5 +1,11 @@
 # @uidu/editor-core
 
+## 2.27.0
+
+### Minor Changes
+
+- 8426e9e: Replace FontAwesome Pro icons with lucide-react
+
 ## 2.26.1
 
 ### Patch Changes

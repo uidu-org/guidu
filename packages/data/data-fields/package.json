@@ -1,6 +1,6 @@
 {
   "name": "@uidu/data-fields",
-  "version": "4.7.1",
+  "version": "4.8.0",
   "description": "Data-fields contain all informations to render, edit and customize fields for custom entities",
   "repository": {
     "type": "git",
