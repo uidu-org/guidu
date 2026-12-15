@@ -102,7 +102,7 @@
   "manypkg": {
     "defaultBranch": "main",
     "ignoredRules": [
-      "INVALID_REPOSITORY_FIELD"
+      "INCORRECT_REPOSITORY_FIELD"
     ]
   },
   "preconstruct": {
