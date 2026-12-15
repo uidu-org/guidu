@@ -1,5 +1,12 @@
 # @uidu/email-builder
 
+## 0.11.3
+
+### Patch Changes
+
+- Updated dependencies [8426e9e]
+  - @uidu/editor-core@2.27.0
+
 ## 0.11.2
 
 ### Patch Changes

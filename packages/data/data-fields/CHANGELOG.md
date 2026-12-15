@@ -1,5 +1,11 @@
 # @uidu/data-fields
 
+## 4.8.0
+
+### Minor Changes
+
+- 8426e9e: Replace FontAwesome Pro icons with lucide-react
+
 ## 4.7.1
 
 ### Patch Changes
