@@ -1,7 +1,11 @@
 {
   "name": "@uidu/fs-loader",
   "version": "0.1.55",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/build/fs-loader",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "build/fs-loader"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "index.js",

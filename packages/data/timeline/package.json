@@ -2,7 +2,11 @@
   "name": "@uidu/timeline",
   "version": "0.5.1",
   "description": "Timeline view for data",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/data/timeline",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/data/timeline"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-timeline.cjs.js",

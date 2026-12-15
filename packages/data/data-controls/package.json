@@ -2,7 +2,11 @@
   "name": "@uidu/data-controls",
   "version": "4.10.2",
   "description": "Elements to filter, sort, group data",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/data/data-controls",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/data/data-controls"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

@@ -2,7 +2,11 @@
   "name": "@uidu/devise",
   "version": "1.12.1",
   "description": "React component tied to devise for sign_in, sign_up and password recovery ",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/authentication/devise",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/authentication/devise"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-devise.cjs.js",

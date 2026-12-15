@@ -100,7 +100,10 @@
     ]
   },
   "manypkg": {
-    "defaultBranch": "main"
+    "defaultBranch": "main",
+    "ignoredRules": [
+      "INVALID_REPOSITORY_FIELD"
+    ]
   },
   "preconstruct": {
     "packages": [

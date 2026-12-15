@@ -2,7 +2,11 @@
   "name": "@uidu/emoji",
   "version": "1.0.1",
   "description": "Fabric emoji React components",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/elements/emoji",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/elements/emoji"
+  },
   "license": "Apache-2.0",
   "sideEffects": false,
   "main": "dist/uidu-emoji.cjs.js",

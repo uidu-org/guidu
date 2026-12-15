@@ -2,7 +2,11 @@
   "name": "@uidu/tooltip",
   "version": "0.12.1",
   "description": "A React Component for displaying Tooltips",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/tooltip",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/tooltip"
+  },
   "license": "ISC",
   "author": "uidu",
   "sideEffects": false,

@@ -1,7 +1,11 @@
 {
   "name": "@uidu/field-date-range",
   "version": "2.9.1",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-date-range",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-date-range"
+  },
   "license": "MIT",
   "sideEffects": false,
   "main": "dist/uidu-field-date-range.cjs.js",

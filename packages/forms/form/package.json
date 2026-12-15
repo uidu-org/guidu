@@ -2,7 +2,11 @@
   "name": "@uidu/form",
   "version": "3.4.1",
   "description": "Forms using Formsy",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/form",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/form"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

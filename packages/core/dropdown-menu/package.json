@@ -2,7 +2,11 @@
   "name": "@uidu/dropdown-menu",
   "version": "1.1.0",
   "description": "Creates a dropdown menu, with optional groups, headings, icons, checkbox items, radio group items and disabled items.",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/dropdown-menu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/dropdown-menu"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "dist/uidu-dropdown-menu.cjs.js",

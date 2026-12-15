@@ -2,7 +2,11 @@
   "name": "@uidu/page-header",
   "version": "1.2.1",
   "description": "A React component that represents Header of an application page",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/navigation/page-header",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/navigation/page-header"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

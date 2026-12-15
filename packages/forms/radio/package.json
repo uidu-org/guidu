@@ -2,7 +2,11 @@
   "name": "@uidu/radio",
   "version": "2.9.1",
   "description": "Radio component for forms",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/radio",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/radio"
+  },
   "license": "MIT",
   "sideEffects": false,
   "main": "dist/uidu-radio.cjs.js",

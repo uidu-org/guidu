@@ -2,7 +2,11 @@
   "name": "@uidu/responsivr",
   "version": "0.11.1",
   "description": "Responsivr manages media query component logics",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/navigation/responsivr",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/navigation/responsivr"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-responsivr.cjs.js",

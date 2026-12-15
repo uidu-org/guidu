@@ -2,7 +2,11 @@
   "name": "@uidu/chat-room",
   "version": "0.11.1",
   "description": "A video-chat room",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/messaging/chat-room",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/messaging/chat-room"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-chat-room.cjs.js",

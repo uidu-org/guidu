@@ -2,7 +2,11 @@
   "name": "@uidu/side-navigation",
   "version": "1.10.1",
   "description": "Downshift React component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/navigation/side-navigation",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/navigation/side-navigation"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-side-navigation.cjs.js",

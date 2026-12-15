@@ -2,7 +2,11 @@
   "name": "@uidu/adf-utils",
   "version": "3.0.1",
   "description": "Set of utilities to traverse, modify and create ADF documents.",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/adf-utils",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/adf-utils"
+  },
   "license": "Apache-2.0",
   "author": "uidu",
   "maintainers": [

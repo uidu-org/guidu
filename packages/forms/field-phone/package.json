@@ -1,7 +1,11 @@
 {
   "name": "@uidu/field-phone",
   "version": "2.8.1",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-phone",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-phone"
+  },
   "license": "MIT",
   "sideEffects": false,
   "main": "dist/uidu-field-phone.cjs.js",

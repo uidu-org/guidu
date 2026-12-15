@@ -2,7 +2,11 @@
   "name": "@uidu/section-message",
   "version": "0.13.1",
   "description": "A react component used to alert users of a particular screen area that needs user action",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/section-message",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/section-message"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

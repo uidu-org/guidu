@@ -8,6 +8,7 @@ on:
 permissions:
   id-token: write  # Required for OIDC
   contents: write
+  pull-requests: write  # Required to open the release PR
 
 jobs:
   deploy:
@@ -27,6 +28,14 @@ jobs:
 
       - name: Install dependencies
         run: yarn install --no-immutable
+
+      # npm trusted publishing needs Node >= 22.14 and npm >= 11.5.1. Dependencies
+      # are installed on Node 20 above because canvas and iltorb don't build on 24.
+      - name: Use Node.js for publishing
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org/
 
       - name: Create Release Pull Request
         uses: changesets/action@v1

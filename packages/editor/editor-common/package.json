@@ -2,7 +2,11 @@
   "name": "@uidu/editor-common",
   "version": "3.1.1",
   "description": "A package that contains common classes and components for editor and renderer",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/editor-common",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/editor-common"
+  },
   "license": "Apache-2.0",
   "author": "uidu",
   "sideEffects": false,

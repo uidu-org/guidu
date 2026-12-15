@@ -1,7 +1,11 @@
 {
   "name": "@uidu/changelog-loader",
   "version": "0.1.35",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/build/changelog-loader",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "build/changelog-loader"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "index.js",

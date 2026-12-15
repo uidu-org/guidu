@@ -2,7 +2,11 @@
   "name": "@uidu/tabs",
   "version": "1.0.1",
   "description": "A tabs component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/navigation/tabs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/navigation/tabs"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-tabs.cjs.js",

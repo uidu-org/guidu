@@ -2,7 +2,11 @@
   "name": "@uidu/payments",
   "version": "1.16.1",
   "description": "Payment form using Stripe",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/ecommerce/payments",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/ecommerce/payments"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-payments.cjs.js",

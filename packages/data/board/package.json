@@ -2,7 +2,11 @@
   "name": "@uidu/board",
   "version": "2.11.1",
   "description": "Trello-like Kanban boards",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/data/board",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/data/board"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-board.cjs.js",

@@ -2,7 +2,11 @@
   "name": "@uidu/list",
   "version": "3.12.1",
   "description": "React component to show data items as calendar",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/data/list",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/data/list"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-list.cjs.js",

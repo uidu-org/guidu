@@ -2,7 +2,11 @@
   "name": "@uidu/popup",
   "version": "1.0.1",
   "description": "A portalled popup primitive that is tied to a trigger element.",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/popup",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/popup"
+  },
   "license": "Apache-2.0",
   "author": "Atlassian Pty Ltd",
   "sideEffects": false,

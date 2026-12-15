@@ -2,7 +2,11 @@
   "name": "@uidu/dashboard-controls",
   "version": "1.10.1",
   "description": "Elements to filter, sort, group data",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/data/dashboard-controls",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/data/dashboard-controls"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-dashboard-controls.cjs.js",

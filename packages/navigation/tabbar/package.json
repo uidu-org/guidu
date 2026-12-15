@@ -2,7 +2,11 @@
   "name": "@uidu/tabbar",
   "version": "0.11.1",
   "description": "Downshift React component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/navigation/tabbar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/navigation/tabbar"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-tabbar.cjs.js",

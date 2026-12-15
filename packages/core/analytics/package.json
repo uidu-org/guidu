@@ -2,7 +2,11 @@
   "name": "@uidu/analytics",
   "version": "0.13.1",
   "description": "The uidu component analytics framework",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/analytics",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/analytics"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "dist/uidu-analytics.cjs.js",

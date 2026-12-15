@@ -2,7 +2,11 @@
   "name": "@uidu/field-color-picker",
   "version": "3.8.1",
   "description": "A color picker React Component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-color-picker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-color-picker"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-field-color-picker.cjs.js",

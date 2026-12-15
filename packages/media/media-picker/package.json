@@ -2,7 +2,11 @@
   "name": "@uidu/media-picker",
   "version": "1.12.1",
   "description": "uidu media picker, using Uppy",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/media/media-picker",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/media/media-picker"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "dist/uidu-media-picker.cjs.js",

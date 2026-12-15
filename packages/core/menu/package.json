@@ -2,7 +2,11 @@
   "name": "@uidu/menu",
   "version": "0.17.1",
   "description": "A collection of composable menu components that can be used anywhere.",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/menu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/menu"
+  },
   "license": "ISC",
   "author": "uidu",
   "sideEffects": false,

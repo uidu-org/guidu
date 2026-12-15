@@ -1,7 +1,11 @@
 {
   "name": "@uidu/email-builder",
   "version": "0.11.2",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/email-builder",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/email-builder"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

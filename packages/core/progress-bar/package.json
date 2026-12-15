@@ -2,7 +2,11 @@
   "name": "@uidu/progress-bar",
   "version": "0.12.1",
   "description": "A React component that is a progress bar",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/progress-bar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/progress-bar"
+  },
   "license": "Apache-2.0",
   "author": "Atlassian Pty Ltd",
   "sideEffects": false,

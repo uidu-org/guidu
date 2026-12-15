@@ -2,7 +2,11 @@
   "name": "@uidu/dashboard-manager",
   "version": "2.12.1",
   "description": "Data manager with different views, filter and sorts",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/data/dashboard-manager",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/data/dashboard-manager"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-dashboard-manager.cjs.js",

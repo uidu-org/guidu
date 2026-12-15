@@ -2,7 +2,11 @@
   "name": "@uidu/blanket",
   "version": "1.1.0",
   "description": "A React component that covers the underlying UI for a layered component.",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/blanket",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/blanket"
+  },
   "license": "ISC",
   "author": "uidu",
   "sideEffects": false,

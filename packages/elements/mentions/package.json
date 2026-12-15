@@ -2,7 +2,11 @@
   "name": "@uidu/mentions",
   "version": "1.0.1",
   "description": "A React component that renders a message",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/elements/mentions",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/elements/mentions"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

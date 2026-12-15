@@ -2,7 +2,11 @@
   "name": "@uidu/message-renderer",
   "version": "0.12.1",
   "description": "Message renderer",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/messaging/message-renderer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/messaging/message-renderer"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-message-renderer.cjs.js",
