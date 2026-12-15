@@ -1,10 +1,10 @@
-import { faMapMarkerAlt } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { MapPinIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const mocks = loadable(() => import('./mocks'));
 
@@ -17,7 +17,7 @@ const Address: ColumnDef<unknown> = {
         id="uidu.data-fields.address.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faMapMarkerAlt} />,
+    icon: <FieldIcon icon={MapPinIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="Allow geolocation of your records with Google Maps autocomplete help"

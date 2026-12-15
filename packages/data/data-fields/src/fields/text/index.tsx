@@ -1,10 +1,10 @@
-import { faParagraph } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { PilcrowIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const Filter = loadable(
   () => import('../../components/filters/TextFilterForm'),
@@ -18,7 +18,7 @@ const Text: ColumnDef<unknown, string> = {
     name: (
       <FormattedMessage defaultMessage="Text" id="uidu.data-fields.text.name" />
     ),
-    icon: <FontAwesomeIcon icon={faParagraph} />,
+    icon: <FieldIcon icon={PilcrowIcon} />,
     description: (
       <FormattedMessage
         id="uidu.data-fields.text.description"

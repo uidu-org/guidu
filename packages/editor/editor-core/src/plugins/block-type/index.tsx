@@ -1,5 +1,4 @@
-import { faQuotes } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { QuoteIcon } from 'lucide-react';
 import { blockquote, hardBreak, heading } from '@uidu/adf-schema';
 import {
   QuickInsertActionInsert,
@@ -20,6 +19,7 @@ import keymapPlugin from './pm-plugins/keymap';
 import { createPlugin, pluginKey } from './pm-plugins/main';
 import { BlockTypeNode, BlockTypePluginOptions, HeadingLevels } from './types';
 import ToolbarBlockType from './ui/ToolbarBlockType';
+import EditorIcon from '../../ui/EditorIcon';
 
 const headingPluginOptions = ({
   formatMessage,
@@ -138,12 +138,7 @@ const blockTypePlugin = (options?: BlockTypePluginOptions): EditorPlugin => ({
           description: formatMessage(messages.blockquoteDescription),
           priority: 1300,
           keyshortcut: keymaps.tooltip(keymaps.toggleBlockQuote),
-          icon: () => (
-            <FontAwesomeIcon
-              icon={faQuotes}
-              label={formatMessage(messages.blockquote)}
-            />
-          ),
+          icon: () => <EditorIcon icon={QuoteIcon} />,
           action(insert, state) {
             const tr = insert(
               state.schema.nodes.blockquote.createChecked(

@@ -1,5 +1,4 @@
-import { faCode } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { CodeIcon } from 'lucide-react';
 import { codeBlock } from '@uidu/adf-schema';
 import React from 'react';
 import { EditorPlugin, PMPluginFactoryParams } from '../../types';
@@ -9,6 +8,7 @@ import keymap from './pm-plugins/keymaps';
 import { LowlightPlugin } from './pm-plugins/lowlight';
 import { createPlugin } from './pm-plugins/main';
 import { getToolbarConfig } from './toolbar';
+import EditorIcon from '../../ui/EditorIcon';
 
 const codeBlockPlugin = (): EditorPlugin => ({
   name: 'codeBlock',
@@ -45,7 +45,7 @@ const codeBlockPlugin = (): EditorPlugin => ({
         description: formatMessage(messages.codeblockDescription),
         priority: 700,
         keyshortcut: '```',
-        icon: () => <FontAwesomeIcon icon={faCode} />,
+        icon: () => <EditorIcon icon={CodeIcon} />,
         action(insert, state) {
           const schema = state.schema;
           const tr = insert(schema.nodes.codeBlock.createChecked());

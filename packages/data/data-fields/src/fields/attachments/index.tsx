@@ -1,10 +1,10 @@
-import { faFile } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { FileIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const mocks = loadable(() => import('./mocks'));
 
@@ -17,7 +17,7 @@ const Attachments: ColumnDef<unknown> = {
         id="uidu.data-fields.files.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faFile} />,
+    icon: <FieldIcon icon={FileIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="Attachments allow you to add images, documents, or other files which can then be viewed or downloaded."

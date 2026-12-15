@@ -1,5 +1,4 @@
-import { faColumns3 } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { Columns3Icon } from 'lucide-react';
 import { layoutColumn, layoutSection } from '@uidu/adf-schema';
 import React from 'react';
 import { EditorPlugin } from '../../types';
@@ -10,6 +9,7 @@ import { default as createLayoutPlugin } from './pm-plugins/main';
 import { pluginKey } from './pm-plugins/plugin-key';
 import { LayoutState } from './pm-plugins/types';
 import { buildToolbar } from './toolbar';
+import EditorIcon from '../../ui/EditorIcon';
 
 export { pluginKey };
 
@@ -50,12 +50,7 @@ const layoutPlugin = (layoutsConfig?: {
         description: formatMessage(messages.columnsDescription),
         keywords: ['layout', 'section', 'column'],
         priority: 1100,
-        icon: () => (
-          <FontAwesomeIcon
-            icon={faColumns3}
-            label={formatMessage(messages.columns)}
-          />
-        ),
+        icon: () => <EditorIcon icon={Columns3Icon} />,
         action(insert, state) {
           const tr = insert(createDefaultLayoutSection(state));
 

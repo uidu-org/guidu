@@ -1,7 +1,3 @@
-import '@fortawesome/fontawesome-free/scss/brands.scss';
-import '@fortawesome/fontawesome-free/scss/fontawesome.scss';
-import '@fortawesome/fontawesome-free/scss/regular.scss';
-import '@fortawesome/fontawesome-free/scss/solid.scss';
 import React, { Component } from 'react';
 import Table from '../';
 import { availableColumns, fetchContacts } from '../examples-utils';
@@ -16,7 +12,7 @@ export default class Basic extends Component<any, any> {
   }
 
   componentDidMount() {
-    fetchContacts().then(rowData => this.setState({ rowData }));
+    fetchContacts().then((rowData) => this.setState({ rowData }));
   }
 
   render() {

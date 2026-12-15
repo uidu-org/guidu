@@ -1,8 +1,8 @@
-import { faPoll } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ChartBarIcon } from 'lucide-react';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
+import FieldIcon from '../../components/FieldIcon';
 
 const Vote: ColumnDef<unknown, object> = {
   meta: {
@@ -10,7 +10,7 @@ const Vote: ColumnDef<unknown, object> = {
     name: (
       <FormattedMessage defaultMessage="Vote" id="uidu.data-fields.vote.name" />
     ),
-    icon: <FontAwesomeIcon icon={faPoll} />,
+    icon: <FieldIcon icon={ChartBarIcon} />,
   },
 };
 

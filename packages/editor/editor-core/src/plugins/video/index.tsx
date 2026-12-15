@@ -1,5 +1,4 @@
-import { faVideo } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { VideoIcon } from 'lucide-react';
 import { video } from '@uidu/adf-schema';
 import { ModalTransition } from '@uidu/modal-dialog';
 import React from 'react';
@@ -15,6 +14,7 @@ import createPlugin from './pm-plugins/main';
 import { pluginKey as videoPluginKey } from './pm-plugins/plugin-key';
 import { VideoState } from './pm-plugins/types';
 import VideoPicker from './ui/VideoPicker';
+import EditorIcon from '../../ui/EditorIcon';
 
 const videoPlugin = (): EditorPlugin => ({
   name: 'video',
@@ -84,12 +84,7 @@ const videoPlugin = (): EditorPlugin => ({
         priority: 800,
         keywords: ['video', 'youtube', '/'],
         keyshortcut: '//',
-        icon: () => (
-          <FontAwesomeIcon
-            icon={faVideo}
-            label={formatMessage(messages.video)}
-          />
-        ),
+        icon: () => <EditorIcon icon={VideoIcon} />,
         action: (insert, state) => {
           const tr = insert('');
           return tr.setMeta(videoPluginKey, {

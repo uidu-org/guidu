@@ -1,5 +1,4 @@
-import { faListOl, faListUl } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ListIcon, ListOrderedIcon } from 'lucide-react';
 import { bulletList, listItem, orderedList } from '@uidu/adf-schema';
 import React from 'react';
 import { toggleBulletList, toggleOrderedList, tooltip } from '../../keymaps';
@@ -11,6 +10,7 @@ import inputRulePlugin from './pm-plugins/input-rule';
 import keymapPlugin from './pm-plugins/keymap';
 import { createPlugin, pluginKey } from './pm-plugins/main';
 import ToolbarLists from './ui/ToolbarLists';
+import EditorIcon from '../../ui/EditorIcon';
 
 const listPlugin = (): EditorPlugin => ({
   name: 'list',
@@ -42,12 +42,7 @@ const listPlugin = (): EditorPlugin => ({
         keywords: ['ul', 'unordered list'],
         priority: 1100,
         keyshortcut: tooltip(toggleBulletList),
-        icon: () => (
-          <FontAwesomeIcon
-            icon={faListUl}
-            label={formatMessage(messages.unorderedList)}
-          />
-        ),
+        icon: () => <EditorIcon icon={ListIcon} />,
         action(insert, state) {
           const tr = insert(
             state.schema.nodes.bulletList.createChecked(
@@ -68,12 +63,7 @@ const listPlugin = (): EditorPlugin => ({
         keywords: ['ol', 'ordered list', 'numbered list'],
         priority: 1200,
         keyshortcut: tooltip(toggleOrderedList),
-        icon: () => (
-          <FontAwesomeIcon
-            icon={faListOl}
-            label={formatMessage(messages.orderedList)}
-          />
-        ),
+        icon: () => <EditorIcon icon={ListOrderedIcon} />,
         action(insert, state) {
           const tr = insert(
             state.schema.nodes.orderedList.createChecked(

@@ -1,10 +1,10 @@
-import { faCheckSquare } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { SquareCheckIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const mocks = loadable(() => import('./mocks'));
 
@@ -17,7 +17,7 @@ const Checkbox: ColumnDef<unknown> = {
         id="uidu.data-fields.checkbox.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faCheckSquare} />,
+    icon: <FieldIcon icon={SquareCheckIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="A single checkbox that can be checked or unchecked."

@@ -1,5 +1,4 @@
-import { faTable } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { TableIcon } from 'lucide-react';
 import { table, tableCell, tableHeader, tableRow } from '@uidu/adf-schema';
 import { tableEditing } from 'prosemirror-tables';
 import { createTable } from 'prosemirror-utils';
@@ -24,6 +23,7 @@ import FloatingDeleteButton from './ui/FloatingDeleteButton';
 import FloatingInsertButton from './ui/FloatingInsertButton';
 import LayoutButton from './ui/LayoutButton';
 import { isLayoutSupported } from './utils';
+import EditorIcon from '../../ui/EditorIcon';
 
 interface TablePluginOptions {
   tableOptions: PluginConfig;
@@ -202,12 +202,7 @@ const tablesPlugin = (options?: TablePluginOptions): EditorPlugin => ({
         description: formatMessage(messages.tableDescription),
         priority: 600,
         keyshortcut: tooltip(toggleTable),
-        icon: () => (
-          <FontAwesomeIcon
-            icon={faTable}
-            label={formatMessage(messages.table)}
-          />
-        ),
+        icon: () => <EditorIcon icon={TableIcon} />,
         action(insert, state) {
           const tr = insert(createTable(state.schema));
           return tr;

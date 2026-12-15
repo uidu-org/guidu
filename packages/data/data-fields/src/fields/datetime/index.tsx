@@ -1,5 +1,4 @@
-import { faClock } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ClockIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import dayjs from 'dayjs';
@@ -8,6 +7,7 @@ import utc from 'dayjs/plugin/utc';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 dayjs.extend(localizedFormat);
 dayjs.extend(utc);
@@ -26,7 +26,7 @@ const Datetime: ColumnDef<unknown, string> = {
         id="uidu.data-fields.datetime.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faClock} />,
+    icon: <FieldIcon icon={ClockIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="Enter a date (e.g. 11/12/2013) or pick one from a calendar."

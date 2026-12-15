@@ -1,10 +1,10 @@
-import { faUsers } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { UsersIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const Filter = loadable(
   () => import('../../components/filters/SelectFilterForm'),
@@ -19,7 +19,7 @@ const Member: ColumnDef<unknown> = {
         id="uidu.data-fields.member.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faUsers} />,
+    icon: <FieldIcon icon={UsersIcon} />,
     color: 'hotpink',
     description: (
       <FormattedMessage

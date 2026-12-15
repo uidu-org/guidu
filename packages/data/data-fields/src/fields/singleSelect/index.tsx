@@ -1,9 +1,9 @@
-import { faChevronCircleDown } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { CircleChevronDownIcon } from 'lucide-react';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import withOptions from '../../hoc/withOptions';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 export default withOptions({
   meta: {
@@ -14,7 +14,7 @@ export default withOptions({
         id="uidu.data-fields.singleSelect.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faChevronCircleDown} />,
+    icon: <FieldIcon icon={CircleChevronDownIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="Single select allows you to select a single option from predefined options in a dropdown."

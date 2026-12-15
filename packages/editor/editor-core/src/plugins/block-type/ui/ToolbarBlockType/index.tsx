@@ -1,5 +1,4 @@
-import { faChevronDown } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ChevronDownIcon } from 'lucide-react';
 import { akEditorMenuZIndex } from '@uidu/editor-common';
 import React, { createElement, useState } from 'react';
 import { defineMessages, FormattedMessage, useIntl } from 'react-intl';
@@ -17,6 +16,7 @@ import ToolbarButton from '../../../../ui/ToolbarButton';
 import { BlockTypeState } from '../../pm-plugins/main';
 import { BlockType, NORMAL_TEXT } from '../../types';
 import { BlockTypeMenuItem, KeyboardShortcut } from './styled';
+import EditorIcon from '../../../../ui/EditorIcon';
 
 export const messages = defineMessages({
   textStyles: {
@@ -91,7 +91,7 @@ export default function ToolbarBlockType({
         aria-label="Font style"
         iconAfter={
           <ExpandIconWrapper tw="text-base">
-            <FontAwesomeIcon tw="h-3 w-3" icon={faChevronDown} />
+            <EditorIcon tw="h-3 w-3" icon={ChevronDownIcon} />
           </ExpandIconWrapper>
         }
       >

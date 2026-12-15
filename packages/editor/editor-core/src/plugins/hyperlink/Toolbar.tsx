@@ -1,9 +1,4 @@
-import {
-  faExternalLink,
-  faPenAlt,
-  faUnlink,
-} from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ExternalLinkIcon, PenIcon, UnlinkIcon } from 'lucide-react';
 import { isSafeUrl, LinkAttributes } from '@uidu/adf-schema';
 import { Mark } from 'prosemirror-model';
 import { EditorState } from 'prosemirror-state';
@@ -35,6 +30,7 @@ import {
 } from './pm-plugins/main';
 import RecentList from './ui/HyperlinkAddToolbar';
 import { normalizeUrl } from './utils';
+import EditorIcon from '../../ui/EditorIcon';
 
 /* type guard for edit links */
 function isEditLink(
@@ -162,9 +158,7 @@ export const getToolbarConfig: FloatingToolbarHandler = (
               title: labelOpenLink,
               showTitle: true,
               appearance: 'link',
-              icon: () => (
-                <FontAwesomeIcon tw="h-4 w-4" icon={faExternalLink} />
-              ),
+              icon: () => <EditorIcon tw="h-4 w-4" icon={ExternalLinkIcon} />,
               // className: 'hyperlink-open-link',
             },
             {
@@ -176,7 +170,7 @@ export const getToolbarConfig: FloatingToolbarHandler = (
               selected: false,
               title: editLink,
               showTitle: true,
-              icon: () => <FontAwesomeIcon tw="h-4 w-4" icon={faPenAlt} />,
+              icon: () => <EditorIcon tw="h-4 w-4" icon={PenIcon} />,
             },
             {
               type: 'separator',
@@ -186,7 +180,7 @@ export const getToolbarConfig: FloatingToolbarHandler = (
               onClick: removeLink(pos),
               selected: false,
               title: labelUnlink,
-              icon: () => <FontAwesomeIcon tw="h-4 w-4" icon={faUnlink} />,
+              icon: () => <EditorIcon tw="h-4 w-4" icon={UnlinkIcon} />,
             },
           ],
         };

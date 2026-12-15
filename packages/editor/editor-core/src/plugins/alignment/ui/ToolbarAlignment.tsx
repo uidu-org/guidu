@@ -1,9 +1,4 @@
-import {
-  faAlignCenter,
-  faAlignLeft,
-  faAlignRight,
-} from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { AlignCenterIcon, AlignLeftIcon, AlignRightIcon } from 'lucide-react';
 import { ButtonGroup } from '@uidu/button';
 import { ButtonItem, MenuGroup } from '@uidu/menu';
 import Popup, { TriggerProps } from '@uidu/popup';
@@ -11,11 +6,12 @@ import React, { memo, useCallback, useMemo, useState } from 'react';
 import { useIntl } from 'react-intl';
 import ToolbarButton from '../../../ui/ToolbarButton';
 import { AlignmentPluginState, AlignmentState } from '../types';
+import EditorIcon from '../../../ui/EditorIcon';
 
 export const iconMap = {
-  start: <FontAwesomeIcon icon={faAlignLeft} />,
-  end: <FontAwesomeIcon icon={faAlignRight} />,
-  center: <FontAwesomeIcon icon={faAlignCenter} />,
+  start: <EditorIcon icon={AlignLeftIcon} />,
+  end: <EditorIcon icon={AlignRightIcon} />,
+  center: <EditorIcon icon={AlignCenterIcon} />,
 };
 
 export interface Props {

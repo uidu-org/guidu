@@ -1,5 +1,4 @@
-import { faBold, faItalic } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { BoldIcon, ItalicIcon } from 'lucide-react';
 import { ButtonGroup } from '@uidu/button';
 import { EditorView } from 'prosemirror-view';
 import React, { PureComponent } from 'react';
@@ -12,6 +11,7 @@ import {
 import ToolbarButton from '../../../../ui/ToolbarButton';
 import { toggleEm, toggleStrong } from '../../commands/text-formatting';
 import { TextFormattingState } from '../../pm-plugins/main';
+import EditorIcon from '../../../../ui/EditorIcon';
 
 export const messages = defineMessages({
   bold: {
@@ -64,9 +64,7 @@ class ToolbarTextFormatting extends PureComponent<
             selected={strongActive}
             disabled={disabled || strongDisabled}
             title={renderTooltipContent(labelBold, toggleBold)}
-            iconBefore={
-              <FontAwesomeIcon icon={faBold} tw="h-4 w-4" label={labelBold} />
-            }
+            iconBefore={<EditorIcon icon={BoldIcon} tw="h-4 w-4" />}
           />
         )}
 
@@ -77,13 +75,7 @@ class ToolbarTextFormatting extends PureComponent<
             selected={emActive}
             disabled={disabled || emDisabled}
             title={renderTooltipContent(labelItalic, toggleItalic)}
-            iconBefore={
-              <FontAwesomeIcon
-                icon={faItalic}
-                tw="h-4 w-4"
-                label={labelItalic}
-              />
-            }
+            iconBefore={<EditorIcon icon={ItalicIcon} tw="h-4 w-4" />}
           />
         )}
       </ButtonGroup>

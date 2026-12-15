@@ -1,5 +1,4 @@
-import { faAt } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { AtSignIcon } from 'lucide-react';
 import { mention } from '@uidu/adf-schema';
 import { ProviderFactory } from '@uidu/editor-common';
 import {
@@ -31,6 +30,7 @@ import mentionNodeView from './nodeviews/mention';
 import { MentionPluginOptions, MentionPluginState } from './types';
 import ToolbarMention from './ui/ToolbarMention';
 import { isTeamType } from './utils';
+import EditorIcon from '../../ui/EditorIcon';
 
 const mentionsPlugin = (options?: MentionPluginOptions): EditorPlugin => {
   let sessionId = uuid();
@@ -90,7 +90,7 @@ const mentionsPlugin = (options?: MentionPluginOptions): EditorPlugin => {
           description: formatMessage(messages.mentionDescription),
           priority: 400,
           keyshortcut: '@',
-          icon: () => <FontAwesomeIcon icon={faAt} />,
+          icon: () => <EditorIcon icon={AtSignIcon} />,
           action(insert, state) {
             const mark = state.schema.mark('typeAheadQuery', {
               trigger: '@',

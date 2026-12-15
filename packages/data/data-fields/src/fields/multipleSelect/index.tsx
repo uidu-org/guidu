@@ -1,9 +1,9 @@
-import { faListUl } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ListIcon } from 'lucide-react';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import withOptions from '../../hoc/withOptions';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 export default withOptions({
   meta: {
@@ -14,7 +14,7 @@ export default withOptions({
         defaultMessage="MultipleSelect"
       />
     ),
-    icon: <FontAwesomeIcon icon={faListUl} />,
+    icon: <FieldIcon icon={ListIcon} />,
     description: (
       <FormattedMessage
         id="uidu.data-fields.multipleSelect.description"

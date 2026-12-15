@@ -1,8 +1,8 @@
-import { faImage } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ImageIcon } from 'lucide-react';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
+import FieldIcon from '../../components/FieldIcon';
 
 const Cover: ColumnDef<unknown> = {
   meta: {
@@ -13,7 +13,7 @@ const Cover: ColumnDef<unknown> = {
         id="uidu.data-fields.cover.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faImage} />,
+    icon: <FieldIcon icon={ImageIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="Add a cover image to your record"

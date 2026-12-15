@@ -1,5 +1,4 @@
-import { faTrash } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { Trash2Icon } from 'lucide-react';
 import {
   createLanguageList,
   DEFAULT_LANGUAGES,
@@ -19,6 +18,7 @@ import {
 } from '../floating-toolbar/types';
 import { changeLanguage, removeCodeBlock } from './actions';
 import { CodeBlockState, pluginKey } from './pm-plugins/main';
+import EditorIcon from '../../ui/EditorIcon';
 
 export const messages = defineMessages({
   selectLanguage: {
@@ -72,7 +72,7 @@ export const getToolbarConfig: FloatingToolbarHandler = (
     const deleteButton: FloatingToolbarButton<Command> = {
       type: 'button',
       appearance: 'danger',
-      icon: () => <FontAwesomeIcon tw="text-base" icon={faTrash} />,
+      icon: () => <EditorIcon tw="text-base" icon={Trash2Icon} />,
       onMouseEnter: hoverDecoration(nodeType, true),
       onMouseLeave: hoverDecoration(nodeType, false),
       onClick: removeCodeBlock,
