@@ -1,5 +1,4 @@
-import { faQuestionCircle } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { CircleQuestionMarkIcon } from 'lucide-react';
 import { Providers } from '@uidu/editor-common/provider-factory';
 import { keymap } from 'prosemirror-keymap';
 import { EditorState, Plugin, Transaction } from 'prosemirror-state';
@@ -13,6 +12,7 @@ import { pluginKey as quickInsertPluginKey } from '../quick-insert';
 import { openHelpCommand } from './commands';
 import { pluginKey } from './plugin-key';
 import { HelpDialogLoader } from './ui/HelpDialogLoader';
+import EditorIcon from '../../ui/EditorIcon';
 
 export function createPlugin(dispatch: Function, imageEnabled: boolean) {
   return new Plugin({
@@ -62,12 +62,7 @@ const helpDialog = (
         keywords: ['help', '?'],
         priority: 4000,
         keyshortcut: tooltip(openHelp),
-        icon: () => (
-          <FontAwesomeIcon
-            icon={faQuestionCircle}
-            label={formatMessage(messages.help)}
-          />
-        ),
+        icon: () => <EditorIcon icon={CircleQuestionMarkIcon} />,
         action(insert, state) {
           const tr = insert('');
           openHelpCommand(tr);

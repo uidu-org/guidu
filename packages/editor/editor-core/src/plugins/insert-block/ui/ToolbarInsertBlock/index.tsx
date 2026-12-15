@@ -8,18 +8,17 @@ import PlaceholderTextIcon from '@atlaskit/icon/glyph/media-services/text';
 import data from '@emoji-mart/data';
 import Picker from '@emoji-mart/react';
 import {
-  faCalendar,
-  faCode,
-  faColumns3,
-  faFaceSmile,
-  faImages,
-  faLink,
-  faPlus,
-  faQuoteLeft,
-  faTable,
-  faVideo,
-} from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+  CalendarIcon,
+  CodeIcon,
+  Columns3Icon,
+  ImagesIcon,
+  LinkIcon,
+  PlusIcon,
+  QuoteIcon,
+  SmileIcon,
+  TableIcon,
+  VideoIcon,
+} from 'lucide-react';
 import { ButtonGroup } from '@uidu/button';
 import { akEditorMenuZIndex, Popup } from '@uidu/editor-common';
 import { EmojiId } from '@uidu/emoji/types';
@@ -51,11 +50,12 @@ import { setVideoPickerAt } from '../../../video/actions';
 import { messages } from './messages';
 import { TriggerWrapper } from './styles';
 import { Props, State } from './types';
+import EditorIcon from '../../../../ui/EditorIcon';
 
 const blockTypeIcons = {
-  codeblock: () => <FontAwesomeIcon tw="h-4 w-4" icon={faCode} />,
+  codeblock: () => <EditorIcon tw="h-4 w-4" icon={CodeIcon} />,
   panel: InfoIcon,
-  blockquote: () => <FontAwesomeIcon tw="h-4 w-4" icon={faQuoteLeft} />,
+  blockquote: () => <EditorIcon tw="h-4 w-4" icon={QuoteIcon} />,
 };
 
 /**
@@ -264,7 +264,7 @@ class ToolbarInsertBlock extends React.PureComponent<
         title={renderTooltipContent(labelInsertMenu, undefined, '/')}
         iconBefore={
           <TriggerWrapper tw="text-base">
-            <FontAwesomeIcon icon={faPlus} />
+            <EditorIcon icon={PlusIcon} />
           </TriggerWrapper>
         }
       />
@@ -354,9 +354,7 @@ class ToolbarInsertBlock extends React.PureComponent<
         content: labelLink,
         value: { name: 'link' },
         isDisabled: linkDisabled,
-        elemBefore: (
-          <FontAwesomeIcon tw="h-4 w-4" icon={faLink} label={labelLink} />
-        ),
+        elemBefore: <EditorIcon tw="h-4 w-4" icon={LinkIcon} />,
         elemAfter: shortcutLink ? (
           <Shortcut>{shortcutLink}</Shortcut>
         ) : undefined,
@@ -368,13 +366,7 @@ class ToolbarInsertBlock extends React.PureComponent<
       items.push({
         content: labelFilesAndImages,
         value: { name: 'media' },
-        elemBefore: (
-          <FontAwesomeIcon
-            tw="h-4 w-4"
-            icon={faImages}
-            label={labelFilesAndImages}
-          />
-        ),
+        elemBefore: <EditorIcon tw="h-4 w-4" icon={ImagesIcon} />,
       });
     }
     if (imageUploadSupported) {
@@ -383,9 +375,7 @@ class ToolbarInsertBlock extends React.PureComponent<
         content: labelImage,
         value: { name: 'image upload' },
         isDisabled: !imageUploadEnabled,
-        elemBefore: (
-          <FontAwesomeIcon tw="h-4 w-4" icon={faImages} label={labelImage} />
-        ),
+        elemBefore: <EditorIcon tw="h-4 w-4" icon={ImagesIcon} />,
       });
     }
     // if (mentionsSupported) {
@@ -405,9 +395,7 @@ class ToolbarInsertBlock extends React.PureComponent<
         content: labelEmoji,
         value: { name: 'emoji' },
         isDisabled: emojiDisabled || !isTypeAheadAllowed,
-        elemBefore: (
-          <FontAwesomeIcon tw="h-4 w-4" icon={faFaceSmile} label={labelEmoji} />
-        ),
+        elemBefore: <EditorIcon tw="h-4 w-4" icon={SmileIcon} />,
         handleRef: this.handleButtonRef,
         elemAfter: <Shortcut>:</Shortcut>,
         shortcut: ':',
@@ -419,9 +407,7 @@ class ToolbarInsertBlock extends React.PureComponent<
       items.push({
         content: labelTable,
         value: { name: 'table' },
-        elemBefore: (
-          <FontAwesomeIcon tw="h-4 w-4" icon={faTable} label={labelTable} />
-        ),
+        elemBefore: <EditorIcon tw="h-4 w-4" icon={TableIcon} />,
         elemAfter: shortcutTable ? (
           <Shortcut>{shortcutTable}</Shortcut>
         ) : undefined,
@@ -433,7 +419,7 @@ class ToolbarInsertBlock extends React.PureComponent<
       items.push({
         content: labelColumns,
         value: { name: 'layout' },
-        elemBefore: <FontAwesomeIcon tw="h-4 w-4" icon={faColumns3} />,
+        elemBefore: <EditorIcon tw="h-4 w-4" icon={Columns3Icon} />,
       });
     }
     if (availableWrapperBlockTypes) {
@@ -491,7 +477,7 @@ class ToolbarInsertBlock extends React.PureComponent<
       items.push({
         content: labelDate,
         value: { name: 'date' },
-        elemBefore: <FontAwesomeIcon icon={faCalendar} label={labelDate} />,
+        elemBefore: <EditorIcon icon={CalendarIcon} />,
         elemAfter: <Shortcut>//</Shortcut>,
         shortcut: '//',
       });
@@ -502,9 +488,7 @@ class ToolbarInsertBlock extends React.PureComponent<
       items.push({
         content: labelVideo,
         value: { name: 'video' },
-        elemBefore: (
-          <FontAwesomeIcon tw="h-4 w-4" icon={faVideo} label={labelVideo} />
-        ),
+        elemBefore: <EditorIcon tw="h-4 w-4" icon={VideoIcon} />,
         elemAfter: <Shortcut>/V</Shortcut>,
         shortcut: '/V',
       });

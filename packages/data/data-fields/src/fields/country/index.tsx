@@ -1,11 +1,11 @@
-import { faGlobe } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { GlobeIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import { allCountries } from '@uidu/select';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const Filter = loadable(
   () => import('../../components/filters/SelectFilterForm'),
@@ -22,7 +22,7 @@ const Country: ColumnDef<unknown> = {
         id="uidu.data-fields.country.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faGlobe} />,
+    icon: <FieldIcon icon={GlobeIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="Add a Country select list to your record"

@@ -1,9 +1,9 @@
-import { faExternalLinkAlt } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ExternalLinkIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
+import FieldIcon from '../../components/FieldIcon';
 
 const Filter = loadable(
   () => import('../../components/filters/TextFilterForm'),
@@ -15,7 +15,7 @@ const Url: ColumnDef<unknown, string> = {
     name: (
       <FormattedMessage defaultMessage="Url" id="uidu.data-fields.url.name" />
     ),
-    icon: <FontAwesomeIcon icon={faExternalLinkAlt} />,
+    icon: <FieldIcon icon={ExternalLinkIcon} />,
     color: '#B0B480',
     description: (
       <FormattedMessage

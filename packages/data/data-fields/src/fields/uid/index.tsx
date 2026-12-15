@@ -1,8 +1,8 @@
-import { faIdBadge } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { IdCardIcon } from 'lucide-react';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
+import FieldIcon from '../../components/FieldIcon';
 
 const Uid: ColumnDef<unknown, string> = {
   meta: {
@@ -10,7 +10,7 @@ const Uid: ColumnDef<unknown, string> = {
     name: (
       <FormattedMessage defaultMessage="ID" id="uidu.data-fields.uid.name" />
     ),
-    icon: <FontAwesomeIcon icon={faIdBadge} />,
+    icon: <FieldIcon icon={IdCardIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="A unique identifier field"

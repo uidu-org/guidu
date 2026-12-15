@@ -1,8 +1,8 @@
-import { faIdBadge } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { IdCardIcon } from 'lucide-react';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
+import FieldIcon from '../../components/FieldIcon';
 
 const Appointment: ColumnDef<unknown> = {
   meta: {
@@ -13,7 +13,7 @@ const Appointment: ColumnDef<unknown> = {
         id="uidu.data-fields.appointment.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faIdBadge} />,
+    icon: <FieldIcon icon={IdCardIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="Allow booking an appointment for this record, based on your of your availabilities"

@@ -1,8 +1,8 @@
-import { faPlus } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { PlusIcon } from 'lucide-react';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
+import FieldIcon from '../../components/FieldIcon';
 
 const AddField: ColumnDef<unknown, string> = {
   meta: {
@@ -13,7 +13,7 @@ const AddField: ColumnDef<unknown, string> = {
         id="uidu.data-fields.add_field.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faPlus} />,
+    icon: <FieldIcon icon={PlusIcon} />,
     color: 'var(--light)',
     description: (
       <FormattedMessage

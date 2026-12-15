@@ -1,5 +1,4 @@
-import { faFont, faLink, faX } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { LinkIcon, TypeIcon, XIcon } from 'lucide-react';
 import { ActivityItem, ActivityProvider } from '@uidu/activity-provider';
 import { colors } from '@uidu/theme';
 import Tooltip from '@uidu/tooltip';
@@ -16,6 +15,7 @@ import {
 } from '../../../../ui/RecentSearch/ToolbarComponents';
 import { INPUT_METHOD } from '../../../analytics';
 import { normalizeUrl } from '../../utils';
+import EditorIcon from '../../../../ui/EditorIcon';
 
 const ClearText = styled.span`
   cursor: pointer;
@@ -307,9 +307,9 @@ class LinkAddToolbar extends PureComponent<
               addonsBefore={[
                 <IconWrapper tw="px-4">
                   <Tooltip content={formatLinkAddressText}>
-                    <FontAwesomeIcon
-                      icon={faLink}
-                      title={formatLinkAddressText}
+                    <EditorIcon
+                      icon={LinkIcon}
+                      aria-label={formatLinkAddressText}
                     />
                   </Tooltip>
                 </IconWrapper>,
@@ -329,9 +329,9 @@ class LinkAddToolbar extends PureComponent<
                   <IconWrapper tw="px-4">
                     <Tooltip content={formatClearLinkText}>
                       <ClearText onClick={this.handleClearText}>
-                        <FontAwesomeIcon
-                          icon={faX}
-                          title={formatClearLinkText}
+                        <EditorIcon
+                          icon={XIcon}
+                          aria-label={formatClearLinkText}
                         />
                       </ClearText>
                     </Tooltip>
@@ -354,7 +354,10 @@ class LinkAddToolbar extends PureComponent<
               addonsBefore={[
                 <IconWrapper tw="px-4">
                   <Tooltip content={formatDisplayText}>
-                    <FontAwesomeIcon icon={faFont} title={formatDisplayText} />
+                    <EditorIcon
+                      icon={TypeIcon}
+                      aria-label={formatDisplayText}
+                    />
                   </Tooltip>
                 </IconWrapper>,
               ]}
@@ -373,9 +376,9 @@ class LinkAddToolbar extends PureComponent<
                   <IconWrapper tw="px-4">
                     <Tooltip content={formatClearLinkText}>
                       <ClearText onClick={this.handleClearDisplayText}>
-                        <FontAwesomeIcon
-                          icon={faX}
-                          title={formatClearLinkText}
+                        <EditorIcon
+                          icon={XIcon}
+                          aria-label={formatClearLinkText}
                         />
                       </ClearText>
                     </Tooltip>

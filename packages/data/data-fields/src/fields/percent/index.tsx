@@ -1,9 +1,9 @@
-import { faPercent } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { PercentIcon } from 'lucide-react';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const Percent: ColumnDef<unknown, number> = {
   meta: {
@@ -20,7 +20,7 @@ const Percent: ColumnDef<unknown, number> = {
         id="uidu.data-fields.percent.description"
       />
     ),
-    icon: <FontAwesomeIcon icon={faPercent} />,
+    icon: <FieldIcon icon={PercentIcon} />,
     color: '#bdb76b',
     valueFormatter: (value) => `${value}%`,
   },

@@ -1,10 +1,10 @@
-import { faStar } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { StarIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const mocks = loadable(() => import('./mocks'));
 
@@ -23,7 +23,7 @@ const Rating: ColumnDef<unknown, number> = {
         id="uidu.data-fields.rating.description"
       />
     ),
-    icon: <FontAwesomeIcon icon={faStar} />,
+    icon: <FieldIcon icon={StarIcon} />,
     color: '#deb887',
   },
   cell: Cell,

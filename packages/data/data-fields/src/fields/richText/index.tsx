@@ -1,9 +1,9 @@
-import { faAlignLeft } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { AlignLeftIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
+import FieldIcon from '../../components/FieldIcon';
 
 const Filter = loadable(
   () => import('../../components/filters/TextFilterForm'),
@@ -20,7 +20,7 @@ const RichText: ColumnDef<unknown, object> = {
         id="uidu.data-fields.richTex.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faAlignLeft} />,
+    icon: <FieldIcon icon={AlignLeftIcon} />,
     description: (
       <FormattedMessage
         id="uidu.data-fields.richText.description"

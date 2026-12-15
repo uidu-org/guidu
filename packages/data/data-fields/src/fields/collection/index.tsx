@@ -1,8 +1,8 @@
-import { faBars } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { MenuIcon } from 'lucide-react';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
+import FieldIcon from '../../components/FieldIcon';
 
 const Collection: ColumnDef<unknown> = {
   meta: {
@@ -13,7 +13,7 @@ const Collection: ColumnDef<unknown> = {
         defaultMessage="Collection"
       />
     ),
-    icon: <FontAwesomeIcon icon={faBars} />,
+    icon: <FieldIcon icon={MenuIcon} />,
     description: (
       <FormattedMessage
         id="uidu.data-fields.collection.description"

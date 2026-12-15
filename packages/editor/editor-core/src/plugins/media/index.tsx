@@ -1,9 +1,7 @@
-import { faImages } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ImagesIcon } from 'lucide-react';
 import { media, mediaGroup, mediaSingle } from '@uidu/adf-schema';
 import type { MediaProvider } from '@uidu/editor-common';
 import * as React from 'react';
-import { FormattedMessage } from 'react-intl';
 import { EditorPlugin, PMPluginFactoryParams } from '../../types';
 import WithPluginState from '../../ui/WithPluginState';
 import { messages } from '../insert-block/ui/ToolbarInsertBlock/messages';
@@ -21,6 +19,7 @@ import { floatingToolbar } from './toolbar';
 import type { CustomMediaPicker, MediaOptions } from './types';
 import ClipboardMediaPickerWrapper from './ui/ClipboardMediaPickerWrapper';
 import ToolbarMedia from './ui/ToolbarMedia';
+import EditorIcon from '../../ui/EditorIcon';
 
 export { insertMediaSingleNode } from './utils/media-single';
 export type { MediaState, MediaProvider, CustomMediaPicker };
@@ -166,13 +165,7 @@ const mediaPlugin = (options?: MediaOptions): EditorPlugin => ({
         description: formatMessage(messages.filesAndImagesDescription),
         priority: 400,
         keywords: ['media', 'attachment'],
-        icon: () => (
-          <FormattedMessage {...messages.filesAndImages}>
-            {(label: string) => (
-              <FontAwesomeIcon icon={faImages} label={label} />
-            )}
-          </FormattedMessage>
-        ),
+        icon: () => <EditorIcon icon={ImagesIcon} />,
         action(insert, state) {
           const pluginState = pluginKey.getState(state);
           pluginState.showMediaPicker();

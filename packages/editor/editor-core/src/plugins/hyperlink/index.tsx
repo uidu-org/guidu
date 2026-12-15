@@ -1,5 +1,4 @@
-import { faLink } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { LinkIcon } from 'lucide-react';
 import { link } from '@uidu/adf-schema';
 import React from 'react';
 import { addLink, tooltip } from '../../keymaps';
@@ -10,6 +9,7 @@ import { createInputRulePlugin } from './pm-plugins/input-rule';
 import { createKeymapPlugin } from './pm-plugins/keymap';
 import { LinkAction, plugin, stateKey } from './pm-plugins/main';
 import { getToolbarConfig } from './Toolbar';
+import EditorIcon from '../../ui/EditorIcon';
 
 const hyperlinkPlugin = (): EditorPlugin => ({
   name: 'hyperlink',
@@ -44,9 +44,7 @@ const hyperlinkPlugin = (): EditorPlugin => ({
         keywords: ['url', 'link', 'hyperlink'],
         priority: 1200,
         keyshortcut: tooltip(addLink),
-        icon: () => (
-          <FontAwesomeIcon icon={faLink} label={formatMessage(messages.link)} />
-        ),
+        icon: () => <EditorIcon icon={LinkIcon} />,
         action(insert, state) {
           const tr = insert(undefined);
           tr.setMeta(stateKey, {

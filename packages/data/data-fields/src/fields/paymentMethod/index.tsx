@@ -1,10 +1,10 @@
-import { faCashRegister } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { CalculatorIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './renderer';
+import FieldIcon from '../../components/FieldIcon';
 
 const Filter = loadable(
   () => import('../../components/filters/SelectFilterForm'),
@@ -19,7 +19,7 @@ const PaymentMethod: ColumnDef<unknown, string> = {
         id="uidu.data-fields.paymentMethod.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faCashRegister} />,
+    icon: <FieldIcon icon={CalculatorIcon} />,
     color: 'darkmagenta',
     description: (
       <FormattedMessage

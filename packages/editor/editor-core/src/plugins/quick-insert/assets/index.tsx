@@ -1,16 +1,16 @@
 import {
-  faH1,
-  faH2,
-  faH3,
-  faH4,
-  faH5,
-  faH6,
-} from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+  Heading1Icon,
+  Heading2Icon,
+  Heading3Icon,
+  Heading4Icon,
+  Heading5Icon,
+  Heading6Icon,
+} from 'lucide-react';
 import loadable from '@loadable/component';
 import React from 'react';
 import { HeadingLevels } from '../../block-type/types';
 import { IconProps } from '../types';
+import EditorIcon from '../../../ui/EditorIcon';
 
 export const IconAction = loadable(() => import('./action'));
 export const IconFeedback = loadable(() => import('./feedback'));
@@ -28,19 +28,19 @@ type HeadingProps = IconProps & {
   level: HeadingLevels;
 };
 
-export function IconHeading({ level, ...props }: HeadingProps) {
+export function IconHeading({ level }: HeadingProps) {
   switch (level) {
     case 1:
-      return <FontAwesomeIcon icon={faH1} {...props} />;
+      return <EditorIcon icon={Heading1Icon} />;
     case 2:
-      return <FontAwesomeIcon icon={faH2} {...props} />;
+      return <EditorIcon icon={Heading2Icon} />;
     case 3:
-      return <FontAwesomeIcon icon={faH3} {...props} />;
+      return <EditorIcon icon={Heading3Icon} />;
     case 4:
-      return <FontAwesomeIcon icon={faH4} {...props} />;
+      return <EditorIcon icon={Heading4Icon} />;
     case 5:
-      return <FontAwesomeIcon icon={faH5} {...props} />;
+      return <EditorIcon icon={Heading5Icon} />;
     default:
-      return <FontAwesomeIcon icon={faH6} {...props} />;
+      return <EditorIcon icon={Heading6Icon} />;
   }
 }

@@ -1,6 +1,5 @@
 import ExpandIcon from '@atlaskit/icon/glyph/chevron-down';
-import { faListOl, faListUl } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ListIcon, ListOrderedIcon } from 'lucide-react';
 import { ButtonGroup } from '@uidu/button';
 import { EditorView } from 'prosemirror-view';
 import * as React from 'react';
@@ -23,6 +22,7 @@ import ToolbarButton from '../../../../ui/ToolbarButton';
 import { DropdownItem } from '../../../block-type/ui/ToolbarBlockType';
 import { toggleBulletList, toggleOrderedList } from '../../commands';
 import { messages } from '../../messages';
+import EditorIcon from '../../../../ui/EditorIcon';
 
 export interface Props {
   editorView: EditorView;
@@ -118,13 +118,7 @@ class ToolbarLists extends PureComponent<Props & WrappedComponentProps, State> {
                 labelUnorderedList,
                 toggleBulletListKeymap,
               )}
-              iconBefore={
-                <FontAwesomeIcon
-                  icon={faListUl}
-                  label={labelUnorderedList}
-                  tw="h-4 w-4"
-                />
-              }
+              iconBefore={<EditorIcon icon={ListIcon} tw="h-4 w-4" />}
             />
             <ToolbarButton
               spacing={isReducedSpacing ? 'none' : 'default'}
@@ -135,13 +129,7 @@ class ToolbarLists extends PureComponent<Props & WrappedComponentProps, State> {
                 labelOrderedList,
                 toggleOrderedListKeymap,
               )}
-              iconBefore={
-                <FontAwesomeIcon
-                  icon={faListOl}
-                  label={labelOrderedList}
-                  tw="h-4 w-4"
-                />
-              }
+              iconBefore={<EditorIcon icon={ListOrderedIcon} tw="h-4 w-4" />}
             />
           </ButtonGroup>
           {isSeparator && <Separator />}
@@ -178,7 +166,7 @@ class ToolbarLists extends PureComponent<Props & WrappedComponentProps, State> {
                 title={labelLists}
                 iconBefore={
                   <Wrapper>
-                    <FontAwesomeIcon icon={faListUl} label={labelLists} />
+                    <EditorIcon icon={ListIcon} />
                     <ExpandIconWrapper>
                       <ExpandIcon label={labelLists} />
                     </ExpandIconWrapper>

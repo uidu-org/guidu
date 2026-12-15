@@ -1,5 +1,4 @@
-import { faSmile } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { SmileIcon } from 'lucide-react';
 import { emoji } from '@uidu/adf-schema';
 import { ProviderFactory } from '@uidu/editor-common/provider-factory';
 import { EmojiDescription, EmojiProvider } from '@uidu/emoji';
@@ -14,6 +13,7 @@ import { typeAheadPluginKey, TypeAheadPluginState } from '../type-ahead';
 import { TypeAheadItem } from '../type-ahead/types';
 import emojiNodeView from './nodeviews/emoji';
 import { EmojiPluginOptions, EmojiPluginState } from './types';
+import EditorIcon from '../../ui/EditorIcon';
 
 export const defaultListLimit = 50;
 const isFullShortName = (query?: string) =>
@@ -56,12 +56,7 @@ const emojiPlugin = (options?: EmojiPluginOptions): EditorPlugin => ({
         description: formatMessage(messages.emojiDescription),
         priority: 500,
         keyshortcut: ':',
-        icon: () => (
-          <FontAwesomeIcon
-            icon={faSmile}
-            label={formatMessage(messages.emoji)}
-          />
-        ),
+        icon: () => <EditorIcon icon={SmileIcon} />,
         action(insert, state) {
           const mark = state.schema.mark('typeAheadQuery', {
             trigger: ':',

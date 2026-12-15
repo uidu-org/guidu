@@ -1,10 +1,10 @@
-import { faEuroSign } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { EuroIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const Filter = loadable(
   () => import('../../components/filters/NumberFilterForm'),
@@ -25,7 +25,7 @@ const Currency: ColumnDef<unknown, number> = {
         id="uidu.data-fields.currency .description"
       />
     ),
-    icon: <FontAwesomeIcon icon={faEuroSign} />,
+    icon: <FieldIcon icon={EuroIcon} />,
     color: '#f4a460',
   },
   cell: Cell,

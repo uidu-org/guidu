@@ -1,9 +1,9 @@
-import { faUserCircle } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { CircleUserIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
+import FieldIcon from '../../components/FieldIcon';
 
 const mocks = loadable(() => import('./mocks'));
 
@@ -16,7 +16,7 @@ const Avatar: ColumnDef<unknown> = {
         id="uidu.data-fields.avatar.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faUserCircle} />,
+    icon: <FieldIcon icon={CircleUserIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="Insert a rounded avatar for the record"

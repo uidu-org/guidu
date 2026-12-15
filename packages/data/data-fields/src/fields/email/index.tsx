@@ -1,10 +1,10 @@
-import { faAt } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { AtSignIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const Filter = loadable(
   () => import('../../components/filters/TextFilterForm'),
@@ -19,7 +19,7 @@ const Email: ColumnDef<unknown, string> = {
         id="uidu.data-fields.email.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faAt} />,
+    icon: <FieldIcon icon={AtSignIcon} />,
     description: (
       <FormattedMessage
         defaultMessage="A valid email address (e.g. andrew@example.com)."

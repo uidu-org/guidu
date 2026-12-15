@@ -1,5 +1,4 @@
-import { faEllipsis } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { EllipsisIcon } from 'lucide-react';
 import { akEditorMenuZIndex } from '@uidu/editor-common';
 import { EditorView } from 'prosemirror-view';
 import React, { PureComponent } from 'react';
@@ -24,6 +23,7 @@ import { clearFormatting } from '../../commands/clear-formatting';
 import * as commands from '../../commands/text-formatting';
 import { ClearFormattingState } from '../../pm-plugins/clear-formatting';
 import { TextFormattingState } from '../../pm-plugins/main';
+import EditorIcon from '../../../../ui/EditorIcon';
 
 export interface Props {
   isDisabled?: boolean;
@@ -142,7 +142,7 @@ class ToolbarAdvancedTextFormatting extends PureComponent<
         title={labelMoreFormatting}
         iconBefore={
           <TriggerWrapper>
-            <FontAwesomeIcon tw="text-base" icon={faEllipsis} />
+            <EditorIcon tw="text-base" icon={EllipsisIcon} />
           </TriggerWrapper>
         }
       />

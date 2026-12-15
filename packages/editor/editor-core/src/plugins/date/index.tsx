@@ -1,5 +1,4 @@
-import { faCalendar } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { CalendarIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { date } from '@uidu/adf-schema';
 import { todayTimestampInUTC } from '@uidu/editor-common';
@@ -18,6 +17,7 @@ import createDatePlugin from './pm-plugins/main';
 import { pluginKey as datePluginKey } from './pm-plugins/plugin-key';
 import { DateState } from './pm-plugins/types';
 import { DateType } from './types';
+import EditorIcon from '../../ui/EditorIcon';
 
 const DatePicker = loadable(
   () =>
@@ -106,12 +106,7 @@ const datePlugin = (): EditorPlugin => ({
         priority: 800,
         keywords: ['time', 'today', '/'],
         keyshortcut: '//',
-        icon: () => (
-          <FontAwesomeIcon
-            icon={faCalendar}
-            label={formatMessage(messages.date)}
-          />
-        ),
+        icon: () => <EditorIcon icon={CalendarIcon} />,
         action(insert, state) {
           const dateNode = state.schema.nodes.date.createChecked({
             timestamp: todayTimestampInUTC(),

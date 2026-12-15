@@ -1,10 +1,10 @@
-import { faPhone } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { PhoneIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const Filter = loadable(
   () => import('../../components/filters/TextFilterForm'),
@@ -19,7 +19,7 @@ const Phone: ColumnDef<unknown, string> = {
         id="uidu.data-fields.phone.name"
       />
     ),
-    icon: <FontAwesomeIcon icon={faPhone} />,
+    icon: <FieldIcon icon={PhoneIcon} />,
     color: '#CB732B',
     description: (
       <FormattedMessage

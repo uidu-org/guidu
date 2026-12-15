@@ -1,10 +1,10 @@
-import { faTasks } from '@fortawesome/pro-regular-svg-icons';
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { ListTodoIcon } from 'lucide-react';
 import loadable from '@loadable/component';
 import { ColumnDef } from '@tanstack/react-table';
 import React from 'react';
 import { FormattedMessage } from 'react-intl';
 import Cell from './Cell';
+import FieldIcon from '../../components/FieldIcon';
 
 const mocks = loadable(() => import('./mocks'));
 
@@ -23,7 +23,7 @@ const Progress: ColumnDef<unknown, number> = {
         id="uidu.data-fields.progress.description"
       />
     ),
-    icon: <FontAwesomeIcon icon={faTasks} />,
+    icon: <FieldIcon icon={ListTodoIcon} />,
     color: '#8fbc8f',
   },
   cell: Cell,
