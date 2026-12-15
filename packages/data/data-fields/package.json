@@ -2,7 +2,11 @@
   "name": "@uidu/data-fields",
   "version": "4.7.1",
   "description": "Data-fields contain all informations to render, edit and customize fields for custom entities",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/data/data-fields",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/data/data-fields"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-data-fields.cjs.js",

@@ -2,7 +2,11 @@
   "name": "@uidu/media-core",
   "version": "4.1.1",
   "description": "It holds shared code between MediaComponents like models, providers, interfaces and utilities",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/media/media-core",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/media/media-core"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "dist/uidu-media-core.cjs.js",

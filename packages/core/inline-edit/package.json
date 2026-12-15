@@ -2,7 +2,11 @@
   "name": "@uidu/inline-edit",
   "version": "0.11.1",
   "description": "A base component used to build inline-editable components that match the Atlassian Design Guidelines",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/inline-edit",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/inline-edit"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

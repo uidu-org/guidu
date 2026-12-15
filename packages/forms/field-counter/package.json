@@ -2,7 +2,11 @@
   "name": "@uidu/field-counter",
   "version": "2.7.1",
   "description": "A counter input element - good for plus-minus elements",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-counter",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-counter"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

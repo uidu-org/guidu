@@ -22,5 +22,9 @@
     "prosemirror-view": "^1.35.0",
     "typescript": "^5.6.3"
   },
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/prosemirror-utils"
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/prosemirror-utils"
+  }
 }

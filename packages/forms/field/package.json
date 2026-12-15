@@ -2,7 +2,11 @@
   "name": "@uidu/field",
   "version": "1.7.1",
   "description": "Load field-* based on field kind",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

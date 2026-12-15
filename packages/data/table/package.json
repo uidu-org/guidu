@@ -2,7 +2,11 @@
   "name": "@uidu/table",
   "version": "6.10.2",
   "description": "React ag-datagrid wrapper with default configurations",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/data/table",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/data/table"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

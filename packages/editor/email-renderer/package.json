@@ -2,7 +2,11 @@
   "name": "@uidu/email-renderer",
   "version": "2.0.1",
   "description": "Email renderer",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/email-renderer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/email-renderer"
+  },
   "license": "Apache-2.0",
   "author": "Atlassian Pty Ltd",
   "sideEffects": false,

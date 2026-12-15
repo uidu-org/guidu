@@ -2,7 +2,11 @@
   "name": "@uidu/themes-uidu",
   "version": "0.6.1",
   "description": "uidu main theme",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/themes/uidu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "themes/uidu"
+  },
   "license": "ISC",
   "author": "",
   "main": "index.scss",

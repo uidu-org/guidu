@@ -1,7 +1,11 @@
 {
   "name": "eslint-config-uidu",
   "version": "0.10.1",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/eslint-config",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/eslint-config"
+  },
   "main": "index.js",
   "files": [
     "index.js"

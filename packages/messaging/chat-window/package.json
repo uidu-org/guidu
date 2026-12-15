@@ -2,7 +2,11 @@
   "name": "@uidu/chat-window",
   "version": "0.13.1",
   "description": "Downshift React component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/messaging/chat-window",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/messaging/chat-window"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-chat-window.cjs.js",

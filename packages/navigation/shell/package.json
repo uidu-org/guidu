@@ -2,7 +2,11 @@
   "name": "@uidu/shell",
   "version": "3.0.1",
   "description": "Downshift React component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/navigation/shell",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/navigation/shell"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-shell.cjs.js",

@@ -2,7 +2,11 @@
   "name": "@uidu/webpack-config",
   "version": "0.11.1",
   "description": "Configurations for webpack used in Guidu",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/build/webpack-config",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "build/webpack-config"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "config/index.js",

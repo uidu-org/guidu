@@ -2,7 +2,11 @@
   "name": "@uidu/renderer",
   "version": "3.0.1",
   "description": "Renderer component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/renderer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/renderer"
+  },
   "license": "MIT",
   "author": "Atlassian Pty Ltd",
   "sideEffects": false,

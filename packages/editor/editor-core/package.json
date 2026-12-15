@@ -1,7 +1,11 @@
 {
   "name": "@uidu/editor-core",
   "version": "2.26.1",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/editor-core",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/editor-core"
+  },
   "license": "MIT",
   "main": "dist/uidu-editor-core.cjs.js",
   "module": "dist/uidu-editor-core.esm.js",

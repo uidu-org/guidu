@@ -2,7 +2,11 @@
   "name": "@uidu/field-mentions",
   "version": "2.7.1",
   "description": "Field Mentions Component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-mentions",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-mentions"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

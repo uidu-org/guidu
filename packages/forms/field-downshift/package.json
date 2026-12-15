@@ -2,7 +2,11 @@
   "name": "@uidu/field-downshift",
   "version": "2.14.1",
   "description": "Downshift React component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-downshift",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-downshift"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

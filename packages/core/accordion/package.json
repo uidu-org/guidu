@@ -2,7 +2,11 @@
   "name": "@uidu/accordion",
   "version": "0.13.1",
   "description": "React accessible accordion component",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/accordion",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/accordion"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

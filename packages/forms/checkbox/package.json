@@ -2,7 +2,11 @@
   "name": "@uidu/checkbox",
   "version": "2.8.1",
   "description": "Checkbox component for use in forms",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/checkbox",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/checkbox"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

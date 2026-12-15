@@ -2,7 +2,11 @@
   "name": "@uidu/portal",
   "version": "1.7.1",
   "description": "Guidu wrapper for rendering components in React portals",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/portal",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/portal"
+  },
   "license": "ISC",
   "author": "uidu",
   "sideEffects": false,

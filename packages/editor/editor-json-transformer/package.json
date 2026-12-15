@@ -2,7 +2,11 @@
   "name": "@uidu/editor-json-transformer",
   "version": "1.10.1",
   "description": "JSON transformer",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/editor-json-transformer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/editor-json-transformer"
+  },
   "license": "Apache-2.0",
   "author": "Atlassian Pty Ltd",
   "sideEffects": false,

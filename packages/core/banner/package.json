@@ -2,7 +2,11 @@
   "name": "@uidu/banner",
   "version": "0.12.1",
   "description": "React component that displays a prominent banner message and icon",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/banner",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/banner"
+  },
   "license": "MIT",
   "sideEffects": false,
   "main": "dist/uidu-banner.cjs.js",

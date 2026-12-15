@@ -2,7 +2,11 @@
   "name": "@uidu/field-toggle",
   "version": "2.7.1",
   "description": "A component to view and switch between enabled or disabled states",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-toggle",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-toggle"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

@@ -2,7 +2,11 @@
   "name": "@uidu/editor-markdown-transformer",
   "version": "1.10.1",
   "description": "Editor Markdown transformer",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/editor-markdown-transformer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/editor-markdown-transformer"
+  },
   "license": "MIT",
   "author": "Atlassian Pty. Ltd",
   "sideEffects": false,

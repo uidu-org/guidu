@@ -2,7 +2,11 @@
   "name": "@uidu/avatar",
   "version": "1.0.1",
   "description": "A component that represents a user",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/avatar",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/avatar"
+  },
   "license": "ISC",
   "author": "uidu",
   "sideEffects": false,

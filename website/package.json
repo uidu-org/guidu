@@ -1,7 +1,11 @@
 {
   "name": "@uidu/guidu-website",
   "version": "0.11.1",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/website",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "website"
+  },
   "license": "MIT",
   "scripts": {
     "prebuild": "rm -rf dist",

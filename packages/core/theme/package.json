@@ -2,7 +2,11 @@
   "name": "@uidu/theme",
   "version": "0.13.1",
   "description": "The Guidu theme framework",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/theme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/theme"
+  },
   "license": "Apache-2.0",
   "author": "Atlassian Pty Ltd",
   "sideEffects": false,

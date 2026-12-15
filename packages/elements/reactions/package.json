@@ -2,7 +2,11 @@
   "name": "@uidu/reactions",
   "version": "0.5.1",
   "description": "A React component that renders a message",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/elements/reactions",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/elements/reactions"
+  },
   "license": "ISC",
   "author": "uidu",
   "sideEffects": false,

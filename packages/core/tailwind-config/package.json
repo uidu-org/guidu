@@ -1,7 +1,11 @@
 {
   "name": "@uidu/tailwind-config",
   "version": "0.8.1",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/tailwind-config",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/tailwind-config"
+  },
   "author": "uidu",
   "sideEffects": false,
   "main": "index.js",

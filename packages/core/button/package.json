@@ -2,7 +2,11 @@
   "name": "@uidu/button",
   "version": "1.11.1",
   "description": "Button component for use in forms",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/button",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/button"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "dist/uidu-button.cjs.js",

@@ -2,7 +2,11 @@
   "name": "@uidu/spinner",
   "version": "0.12.1",
   "description": "A React component that displays a spinning icon to show a loading state",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/spinner",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/spinner"
+  },
   "license": "ISC",
   "author": "uidu",
   "sideEffects": false,

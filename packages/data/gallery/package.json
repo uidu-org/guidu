@@ -2,7 +2,11 @@
   "name": "@uidu/gallery",
   "version": "2.9.1",
   "description": "React component to show data items as gallery card",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/data/gallery",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/data/gallery"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-gallery.cjs.js",

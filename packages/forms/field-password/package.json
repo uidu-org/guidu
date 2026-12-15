@@ -7,7 +7,11 @@
     "ui",
     "uidu"
   ],
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-password",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-password"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

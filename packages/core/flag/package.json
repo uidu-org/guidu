@@ -2,7 +2,11 @@
   "name": "@uidu/flag",
   "version": "0.12.1",
   "description": "Flags are used for confirmations, alerts, and acknowledgments that require minimal user interaction.",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/flag",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/flag"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

@@ -2,7 +2,11 @@
   "name": "@uidu/media-card",
   "version": "0.18.1",
   "description": "Includes all media card related components, CardView, CardViewSmall, Card...",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/media/media-card",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/media/media-card"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "dist/uidu-media-card.cjs.js",

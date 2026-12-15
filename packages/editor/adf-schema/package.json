@@ -2,7 +2,11 @@
   "name": "@uidu/adf-schema",
   "version": "3.0.1",
   "description": "Shared package that contains the ADF-schema (json) and ProseMirror node/mark specs",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/adf-schema",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/adf-schema"
+  },
   "license": "MIT",
   "author": "uidu",
   "sideEffects": false,

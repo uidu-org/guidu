@@ -2,7 +2,11 @@
   "name": "@uidu/field-file-uploader",
   "version": "3.6.2",
   "description": "A file uploader",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-file-uploader",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-file-uploader"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-field-file-uploader.cjs.js",

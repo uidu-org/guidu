@@ -2,7 +2,11 @@
   "name": "@uidu/drawer",
   "version": "0.14.1",
   "description": "React component the renders a Drawer from the left of the screen",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/drawer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/drawer"
+  },
   "license": "ISC",
   "author": "uidu",
   "main": "dist/uidu-drawer.cjs.js",

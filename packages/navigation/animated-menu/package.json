@@ -2,7 +2,11 @@
   "name": "@uidu/animated-menu",
   "version": "1.7.1",
   "description": "Animated menu like Stripe",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/navigation/animated-menu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/navigation/animated-menu"
+  },
   "license": "MIT",
   "author": "uidu",
   "main": "dist/uidu-animated-menu.cjs.js",

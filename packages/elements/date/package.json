@@ -8,7 +8,11 @@
     "teams",
     "ui"
   ],
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/elements/date",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/elements/date"
+  },
   "license": "Apache-2.0",
   "author": "Atlassian Pty Ltd",
   "main": "dist/uidu-date.cjs.js",

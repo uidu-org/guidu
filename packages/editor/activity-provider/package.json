@@ -2,7 +2,11 @@
   "name": "@uidu/activity-provider",
   "version": "0.8.1",
   "description": "Activity provider types",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/activity-provider",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/activity-provider"
+  },
   "license": "Apache-2.0",
   "author": "uidu",
   "sideEffects": false,

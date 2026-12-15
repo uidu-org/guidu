@@ -1,7 +1,11 @@
 {
   "name": "@uidu/field-date",
   "version": "2.10.1",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/forms/field-date",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/forms/field-date"
+  },
   "license": "MIT",
   "sideEffects": false,
   "main": "dist/uidu-field-date.cjs.js",

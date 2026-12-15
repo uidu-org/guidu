@@ -2,7 +2,11 @@
   "name": "@uidu/map",
   "version": "0.13.1",
   "description": "A React component for maps",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/core/map",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/core/map"
+  },
   "license": "ISC",
   "author": "uidu",
   "sideEffects": false,

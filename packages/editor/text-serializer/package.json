@@ -2,7 +2,11 @@
   "name": "@uidu/text-serializer",
   "version": "1.0.3",
   "description": "Renderer schema as full text",
-  "repository": "https://github.com/uidu-org/guidu/tree/main/packages/editor/text-serializer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/uidu-org/guidu.git",
+    "directory": "packages/editor/text-serializer"
+  },
   "license": "MIT",
   "sideEffects": false,
   "main": "dist/uidu-text-serializer.cjs.js",
